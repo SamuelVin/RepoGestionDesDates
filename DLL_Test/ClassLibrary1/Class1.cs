@@ -46,8 +46,7 @@ namespace ClassLibrary1
             }
             dayOfYear += day;
             
-
-            return 0;
+            return dayOfYear;
         }
     }
 }
